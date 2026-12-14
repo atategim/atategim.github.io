@@ -140,8 +140,9 @@ function updWa(i){const g=G[i],a=document.querySelector(`#s-${g.id} .wa`);if(!a)
   const MT={akril:'акрил',qaiyn:'қайың',hdf:'ХДФ',kartina:'картина',smola:'смола'};
   const t=k!=null?(g.slides[k].n===g.title||!MT[g.id]?`«${g.slides[k].n}» ұнады (${k+1}-сурет${c})`:`«${g.slides[k].n}» ${MT[g.id]} түрі ұнады (${k+1}-сурет${c})`)
                  :`Сәлеметсіз бе! Каталогтан ${g.title.toLowerCase()} қызықтырады. Толығырақ айтып беріңізші.`;
-  const im=k!=null?a.closest('section').querySelector(`.sl[data-k="${k}"] img`):null;a._t=t;a._src=im?im.src:'';if(a._src)preBlob(a._src);
-  a.href='https://wa.me/'+phone+(k!=null?'?text='+encodeURIComponent(g.slides[k].n+' ұнады'):''); // 14.12.2026 иесі: сілтемеде тек нөмір тұрсын (мәтін қосса «Открыть ссылку» терезесінде ұзын сандар шығады)
+  const im=k!=null?a.closest('section').querySelector(`.sl[data-k="${k}"] img`):null;a._t=t;a._src=im?im.src:'';
+  const key=a._src?a._src.split('/').pop().split('?')[0].replace(/\.jpg$/,''):'';
+  a.href='https://wa.me/'+phone+(k!=null?'?text='+encodeURIComponent(t+(key?'\nhttps://atategim.github.io/m/'+key:'')):''); // 14.12.2026 иесі: батырма бірден сатушының чатын ашады, хатта шежіренің аты мен суреті бар сілтеме
   const nb=a.parentElement.querySelector('.wa-n');if(nb)nb.textContent='+'+phone.replace(/^(\d)(\d{3})(\d{3})(\d{2})(\d{2})$/,'$1 $2 $3 $4 $5');
   a.innerHTML=WA+'<span>'+(k!=null?'«'+esc(g.slides[k].n)+'» ұнады — WhatsApp-қа жазу':'WhatsApp-қа жазу')+'</span>'}
 
@@ -178,12 +179,6 @@ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;re
     requestAnimationFrame(upd);updWa(i);
     setTimeout(()=>G[i].slides.forEach(s=>[...Object.values(s.v||{}),...Object.values(s.lv||{})].forEach(u=>{const x=new Image();x.src=u})),1500);
   });
-  // 14.12.2026 иесі: «Ұнады» таңдалса, жасыл батырма шежіренің үлкен фотосын жазуымен бірге WhatsApp-қа бөліседі (телефон бөлісу терезесі).
-  // Бөлісу жұмыс істемесе, бұрынғыдай сатушының WhatsApp-ы ашылады.
-  document.addEventListener('click',e=>{const a=e.target.closest('a.wa');if(!a||!a._src)return;const bl=BL[a._src];
-    if(!(bl instanceof Blob)||!navigator.canShare)return;
-    const f=new File([bl],'ata-tegim.jpg',{type:bl.type||'image/jpeg'});if(!navigator.canShare({files:[f]}))return;
-    e.preventDefault();navigator.share({files:[f],text:a._t}).catch(er=>{if(!er||er.name!=='AbortError')window.open(a.href,'_blank','noopener')})});
   document.addEventListener('click',e=>{const b=e.target.closest('.cp');if(!b)return;const n='+'+phone;
     const done=ok=>{b.textContent=ok?'✓ Көшірілді':n;setTimeout(()=>b.textContent='Нөмірді көшіру',2500)};
     try{navigator.clipboard.writeText(n).then(()=>done(true),()=>done(false))}catch(_){done(false)}});
