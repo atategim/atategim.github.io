@@ -1,0 +1,204 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ата тегім каталогы</title>
+<meta property="og:title" content="«Ата тегім» шежіре каталогы">
+<meta property="og:description" content="Түрлері мен бағалары. Ұнағанын таңдап, WhatsApp-қа жазыңыз.">
+<meta property="og:image" content="https://atategim.github.io/img/logo-small.jpg">
+<meta name="claude:search" content="«Ата тегім» шежіре шеберханасының өнім каталогы: акрил, қайың, ХДФ, картина, смола шежірелер және сағат, әр топтың бағасы мен кепілдігі. Сатып алушы суреттерді сырғытып қарап, түсін таңдап, ұнаған шежіресін WhatsApp-қа жазады. Жылы беж қағаз түріндегі каталог, лукбук, прайс-парақ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a family heirloom lookbook a seller sends in WhatsApp
+   IDEA   the workshop's printed catalogue on warm beige paper, one shelf per material
+   PICTURE each material is a swipeable shelf of plaques; tap one to say «осы ұнады»
+   COLOUR beige paper #f3e8d6, walnut ink #2b170c, deep gold #a8741c accent, WhatsApp green for the action
+   TYPE   Montserrat 800 titles, 500–600 text (full Kazakh letters)
+   LAYOUT phone first: logo header, sticky material chips, shelves stacked; wider screens show more slides per shelf */
+:root{color-scheme:light;--bg:#f3e8d6;--card:#fffaf1;--line:#e1cfb1;--ink:#2b170c;--soft:#6d5644;--gold:#a8741c;--gold2:#d9a640;--green:#1f9d55}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:62px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2{margin:0;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+.pad{padding-inline:max(16px,4vw)}
+.wrap{max-width:1240px;margin:0 auto}
+header{padding-block:20px 14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:60px;height:60px;border-radius:50%;box-shadow:0 0 0 2px var(--gold2)}
+.brand b{display:block;font-size:20px;font-weight:800}
+.brand span{font-size:14px;color:var(--soft)}
+h1{font-size:clamp(28px,6vw,42px);font-weight:800;margin-top:14px}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.bd{display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--card);border:1px solid var(--gold2);box-shadow:0 1px 0 rgba(168,116,28,.15);font-size:14px;font-weight:600;color:var(--ink)}
+.bd i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f6e2b6;font-style:normal;font-size:14px}
+.bd b{color:var(--gold);font-weight:800}
+.seller{margin-top:8px;font-size:14px;color:var(--soft)}
+.seller b{color:var(--ink)}
+.chips{position:sticky;top:0;z-index:5;background:rgba(243,232,214,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.chips .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.chips .wrap::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:pointer;white-space:nowrap}
+.chip.on,.chip:hover{background:var(--ink);border-color:var(--ink);color:#fff3dc}
+section{padding-block:24px 6px;border-bottom:1px solid var(--line)}
+.sh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 14px}
+h2{font-size:clamp(22px,4.8vw,30px);font-weight:800}
+.price{color:var(--gold);font-weight:800;font-size:19px;white-space:nowrap}
+.sub{color:var(--soft);font-size:14px;margin:2px 0 12px}
+.car{position:relative}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:34px 2px 6px;scroll-padding-inline:2px}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 76%;scroll-snap-align:start;background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:visible;cursor:pointer;position:relative;padding:0;font:inherit;color:inherit;text-align:start}
+@media(min-width:620px){.sl{flex-basis:40%}}
+@media(min-width:980px){.sl{flex-basis:26%}}
+.sl{display:flex;flex-direction:column;justify-content:flex-start}
+.sl img{display:block;width:100%;border-radius:14px 14px 0 0;aspect-ratio:2/3;flex:none;object-fit:cover;object-position:center;background:#e8dcc6;transition:opacity .2s}
+.sl .nm{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;font-weight:700;font-size:16px}
+.sl .nm .sp{font-style:normal;color:var(--gold);font-weight:800;white-space:nowrap}
+.sl .pr{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;padding:0 12px 10px;margin-top:-6px}
+.sl .pr s{position:relative;display:inline-block;font-size:14px;font-weight:600;color:var(--soft);text-decoration:none;padding:0 2px}
+.sl .pr s::after{content:"";position:absolute;left:-2px;right:-2px;top:50%;height:2px;background:#c0392b;transform:rotate(-14deg);border-radius:2px}
+.sl .pr b{font-size:28px;font-weight:800;color:var(--gold);line-height:1.1;letter-spacing:-.01em}
+.sl .pr i{font-style:normal;font-size:12.5px;font-weight:800;color:#fff;background:#c0392b;padding:2px 8px;border-radius:999px}
+.sl .ps{display:block;padding:0 12px 10px;margin-top:-6px;font-weight:800;font-size:15px;color:var(--gold);line-height:1.45}
+.sl .nm small{font-size:12px;font-weight:600;color:var(--soft);white-space:nowrap}
+.sl.sel{border-color:var(--gold)}
+.sl .ok{position:absolute;top:10px;left:10px;background:var(--gold);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;display:none}
+.sl.sel .ok{display:block}
+.sl.sel .nm small{color:var(--gold)}
+.sl .cl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 2px;padding:0 10px 11px;margin-top:-4px;font-size:12.5px;color:var(--soft)}
+.sl .cl span{display:inline-flex;align-items:center;gap:5px;font-weight:600;color:var(--ink)}
+.sl .cl i{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(43,23,12,.35)}
+.sl .cl span{cursor:pointer;padding:2px 6px 2px 3px;border-radius:999px;border:1px solid transparent}
+.sl .cl span.on{border-color:var(--gold);background:#f6e2b6}
+.dl-Қара{background:#151110}.dl-Күміс{background:linear-gradient(135deg,#f4f4f4,#9a9a9a)}.dl-Алтын{background:linear-gradient(135deg,#f6d77a,#b8861f)}
+.sl .hint{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;padding:0 12px 12px;margin-top:-2px;font-size:12px;line-height:1.35;color:var(--gold);font-weight:600}
+.sl .nophoto{position:absolute;left:10px;right:10px;top:46%;background:rgba(43,23,12,.86);color:#fff3dc;font-size:13px;font-weight:600;text-align:center;padding:10px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+.sl .nophoto.on{opacity:1}
+.sl .top{flex:none;margin-left:auto;font-size:11px!important;padding:5px 9px!important;background:linear-gradient(180deg,#e0a92e,#b8740f);color:#fff;font-size:12.5px;font-weight:800;padding:6px 14px 5px;border-radius:10px;box-shadow:0 3px 8px rgba(43,23,12,.3);letter-spacing:.2px;white-space:nowrap}
+.sl .tags{position:absolute;bottom:calc(100% - 14px);right:8px;left:8px;z-index:3;display:flex;flex-direction:row;align-items:flex-end;justify-content:space-between;gap:6px;pointer-events:none}
+.sl .for{flex:0 1 auto;min-width:0;background:linear-gradient(180deg,#2f9a5f,#1f7a47);color:#fff;font-size:11px;font-weight:700;padding:5px 9px;border-radius:10px;box-shadow:0 3px 8px rgba(43,23,12,.3);white-space:normal;line-height:1.2;max-width:100%;overflow:hidden}
+.sl .top.t1{background:linear-gradient(180deg,#e03a3a,#a51b1b)}
+.d-Ақ{background:#fff}.d-Қара{background:#151110}.d-Қоңыр{background:#6b3f22}
+.nav{position:absolute;top:calc(50% - 26px);transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(43,23,12,.72);color:#fff;font:700 22px Montserrat,sans-serif;cursor:pointer;display:grid;place-items:center}
+.nav.p{left:4px}.nav.n{right:4px}
+.nav[disabled]{opacity:0;pointer-events:none}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;margin:10px 0 18px;border-radius:14px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;font-size:15px;text-align:center;padding:6px 14px;line-height:1.3}
+.wa:hover{filter:brightness(1.08)}
+.wa svg{flex:none}
+.wa-alt{margin:-10px 0 18px;font-size:13px;color:var(--soft);text-align:center;line-height:1.5}
+.wa-alt b{color:var(--ink);white-space:nowrap}
+.cp{font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);background:#f6e2b6;border:1px solid var(--gold);border-radius:999px;padding:4px 10px;margin-left:4px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{padding-block:24px 30px;color:var(--soft);font-size:14px}
+footer b{color:var(--ink)}
+.load{padding:40px 0;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.track{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="pad"><div class="wrap">
+  <div class="brand"><img src="img/logo-small.jpg" alt="Ата тегім логотипі" width="60" height="60"><div><b>ata.tegim</b><span>Ата тегім шеберханасының ресми сайты</span></div></div>
+  <h1>Түрлері мен бағалары</h1>
+  <div class="perks">
+    <span class="bd"><i aria-hidden="true">⏱</i>Жасалуы: <b>1–3 күн</b></span>
+    <span class="bd"><i aria-hidden="true">💳</i><b>0-0-12</b> · % жоқ</span>
+    <span class="bd"><i aria-hidden="true">🚚</i>Жеткізу <b>тегін</b></span>
+    <span class="bd"><i aria-hidden="true">👶</i>Балаларды жаздыру <b>тегін</b></span>
+  </div>
+  <p class="seller" id="seller"></p>
+</div></header>
+
+<nav class="chips pad" aria-label="Топтамалар"><div class="wrap" id="chips"></div></nav>
+<main class="pad"><div class="wrap" id="list"><p class="load">Каталог жүктеліп жатыр…</p></div></main>
+
+<footer class="pad"><div class="wrap">
+  <p><b>Ата тегім</b> шеберханасының ресми сайты. Тектілік — ұлт құндылығы.</p>
+  <p>Бағалар Kaspi Red бойынша, өлшемі мен үлгісіне қарай өзгереді. Instagram: @ata.tegim</p>
+  <p>WhatsApp: <b id="wanum">+7 747 292 00 37</b> — батырма ашылмаса, осы нөмірге жазыңыз.</p>
+</div></footer>
+
+<script>
+{
+const MAIN='77472920037';
+const SW={'Жасыл':'#1f5e4a','Көк':'#1f4fb3','Сұр':'#8e9396','Ағаштың өз түсі':'linear-gradient(135deg,#f1dcb2,#c99a5a)'};
+const WA='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let phone=MAIN,G=[];
+const sel={},col={},lcol={};
+const BL={};function preBlob(u){if(BL[u])return;BL[u]=1;fetch(u).then(r=>r.ok?r.blob():null).then(b=>{BL[u]=b||0}).catch(()=>{BL[u]=0})}
+function readHash(){const m=(location.hash||'').match(/^#w(7\d{10})$/);phone=m?m[1]:MAIN;
+  $('seller').innerHTML=m?'Сатушыңыз: <b>+'+esc(phone.replace(/^(\d)(\d{3})(\d{3})(\d{2})(\d{2})$/,'$1 $2 $3 $4 $5'))+'</b>':'';
+  const wn=$('wanum');if(wn)wn.textContent='+'+phone.replace(/^(\d)(\d{3})(\d{3})(\d{2})(\d{2})$/,'$1 $2 $3 $4 $5');
+  G.forEach((g,i)=>updWa(i))}
+function updWa(i){const g=G[i],a=document.querySelector(`#s-${g.id} .wa`);if(!a)return;
+  const k=sel[i]!=null?sel[i]:null,c=(k!=null&&col[i]&&col[i][k]?', '+col[i][k].toLowerCase()+(/түсі$/i.test(col[i][k])?'':' түсі'):'')+(k!=null&&lcol[i]&&lcol[i][k]?', '+lcol[i][k].toLowerCase()+' әріп':'');
+  const MT={akril:'акрил',qaiyn:'қайың',hdf:'ХДФ',kartina:'картина',smola:'смола'};
+  const t=k!=null?(g.slides[k].n===g.title||!MT[g.id]?`«${g.slides[k].n}» ұнады (${k+1}-сурет${c})`:`«${g.slides[k].n}» ${MT[g.id]} түрі ұнады (${k+1}-сурет${c})`)
+                 :`Сәлеметсіз бе! Каталогтан ${g.title.toLowerCase()} қызықтырады. Толығырақ айтып беріңізші.`;
+  const im=k!=null?a.closest('section').querySelector(`.sl[data-k="${k}"] img`):null;a._t=t;a._src=im?im.src:'';if(a._src)preBlob(a._src);
+  a.href='https://wa.me/'+phone+(k!=null?'?text='+encodeURIComponent(g.slides[k].n+' ұнады'):''); // 14.12.2026 иесі: сілтемеде тек нөмір тұрсын (мәтін қосса «Открыть ссылку» терезесінде ұзын сандар шығады)
+  const nb=a.parentElement.querySelector('.wa-n');if(nb)nb.textContent='+'+phone.replace(/^(\d)(\d{3})(\d{3})(\d{2})(\d{2})$/,'$1 $2 $3 $4 $5');
+  a.innerHTML=WA+'<span>'+(k!=null?'«'+esc(g.slides[k].n)+'» ұнады — WhatsApp-қа жазу':'WhatsApp-қа жазу')+'</span>'}
+
+fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{
+  G=D.groups.filter(g=>g.slides.length);
+  $('chips').innerHTML=G.map(g=>`<button class="chip" type="button" data-to="${esc(g.id)}">${esc(g.title.replace(' шежірелер','').replace('ағашынан','ағашы'))}</button>`).join('');
+  $('list').innerHTML=G.map((g,i)=>`<section id="s-${esc(g.id)}" data-i="${i}">
+    <div class="sh"><h2>${esc(g.title)}</h2><span class="price">${esc(g.price)}</span></div>
+    <p class="sub">${esc([g.war?'Кепілдік '+g.war:'',g.note].filter(Boolean).join(' · '))}</p>
+    <div class="car"><div class="track" tabindex="0" aria-label="${esc(g.title)}">${g.slides.map((s,k)=>`<button type="button" class="sl" data-k="${k}" aria-pressed="false">
+      <img src="${esc(s.img)}" alt="${esc(s.n)}" loading="${i===0&&k<2?'eager':'lazy'}" decoding="async"><span class="ok">✓ Ұнады</span>
+      <span class="tags">${s.for?`<span class="for">🎁 ${esc(s.for)}</span>`:''}${s.top?`<span class="top${String(s.top).includes('Бестселлер')?' t1':''}">${esc(s.top)}</span>`:''}</span><span class="nm"><span>${esc(s.n)}${s.p&&!s.ps&&!s.op?`<em class="sp"> — ${esc(s.p)}</em>`:''}</span><small>${k+1}/${g.slides.length}</small></span>${s.op&&s.p?`<span class="pr"><s>${esc(s.op)}</s><b>${esc(s.p)}</b>${s.dc?`<i>${esc(s.dc)}</i>`:''}</span>`:''}${s.ps?`<span class="ps">${s.ps.map(esc).join('<br>')}</span>`:''}${g.colors?`<span class="cl">Түсі:${(s.co||g.colors).map(c=>`<span data-c="${esc(c)}" class="${s.c===c?'on':''}" role="button" tabindex="0" aria-label="${esc(c)} түсі"><i class="d-${esc(c)}" style="${SW[c]?'background:'+SW[c]:''}"></i>${esc(c)}</span>`).join('')}</span>`:''}${g.colors?'<span class="hint">👆 Түсін басыңыз, суреті ауысады</span>':''}</button>`).join('')}</div>
+      ${g.slides.length>1?'<button class="nav p" type="button" aria-label="Алдыңғы">‹</button><button class="nav n" type="button" aria-label="Келесі">›</button>':''}</div>
+    <a class="wa" href="#" target="_blank" rel="noopener"></a><p class="wa-alt">Батырма ашылмаса, бізге WhatsApp-та жазыңыз: <b class="wa-n"></b> <button type="button" class="cp">Нөмірді көшіру</button></p></section>`).join('');
+  document.querySelectorAll('section[data-i]').forEach(sec=>{
+    const i=+sec.dataset.i,tr=sec.querySelector('.track'),p=sec.querySelector('.nav.p'),n=sec.querySelector('.nav.n');
+    const step=()=>tr.firstElementChild.getBoundingClientRect().width+12;
+    const upd=()=>{if(p){p.disabled=tr.scrollLeft<4;n.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4}};
+    if(p){p.onclick=()=>tr.scrollBy({left:-step(),behavior:'smooth'});n.onclick=()=>tr.scrollBy({left:step(),behavior:'smooth'})}
+    tr.addEventListener('scroll',()=>{clearTimeout(tr._t);tr._t=setTimeout(upd,60)},{passive:true});
+    tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();n&&n.click()}if(e.key==='ArrowLeft'){e.preventDefault();p&&p.click()}});
+    const pick=(b,cb)=>{const k=+b.dataset.k,s=G[i].slides[k],isL=cb.dataset.l!=null,c=isL?cb.dataset.l:cb.dataset.c;
+      ((isL?lcol:col)[i]=(isL?lcol:col)[i]||{})[k]=c;cb.parentElement.querySelectorAll('[data-c],[data-l]').forEach(x=>x.classList.toggle('on',x===cb));
+      const has=isL?(c===s.l||!!s.lv[c]):!!((s.v&&s.v[c])||c===s.c);const src=isL?(c===s.l?s.img:s.lv[c]):(s.v&&s.v[c])||s.img;
+      const im=b.querySelector('img');if(src&&im.getAttribute('src')!==src){im.style.opacity=.45;im.onload=im.onerror=()=>{im.style.opacity=''};im.src=src}
+      if(has){const t=b.querySelector('.nophoto');t&&t.classList.remove('on')}else{let t=b.querySelector('.nophoto');if(!t){t=document.createElement('span');t.className='nophoto';b.appendChild(t)}t.textContent=c+' түсінің суреті әзірге жоқ — сатушы көрсетеді';t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2600)}
+      sel[i]=k;tr.querySelectorAll('.sl').forEach(x=>{const on=+x.dataset.k===k;x.classList.toggle('sel',on);x.setAttribute('aria-pressed',on)});updWa(i)};
+    tr.addEventListener('keydown',e=>{const cb=e.target.closest('[data-c],[data-l]');if(cb&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();pick(cb.closest('.sl'),cb)}});
+    tr.addEventListener('click',e=>{const b=e.target.closest('.sl');if(!b)return;const k=+b.dataset.k;
+      const cb=e.target.closest('[data-c],[data-l]');if(cb){pick(b,cb);return}
+      sel[i]=sel[i]===k?null:k;
+      tr.querySelectorAll('.sl').forEach(s=>{const on=+s.dataset.k===sel[i];s.classList.toggle('sel',on);s.setAttribute('aria-pressed',on)});
+      updWa(i)});
+    requestAnimationFrame(upd);updWa(i);
+    setTimeout(()=>G[i].slides.forEach(s=>[...Object.values(s.v||{}),...Object.values(s.lv||{})].forEach(u=>{const x=new Image();x.src=u})),1500);
+  });
+  // 14.12.2026 иесі: «Ұнады» таңдалса, жасыл батырма шежіренің үлкен фотосын жазуымен бірге WhatsApp-қа бөліседі (телефон бөлісу терезесі).
+  // Бөлісу жұмыс істемесе, бұрынғыдай сатушының WhatsApp-ы ашылады.
+  document.addEventListener('click',e=>{const a=e.target.closest('a.wa');if(!a||!a._src)return;const bl=BL[a._src];
+    if(!(bl instanceof Blob)||!navigator.canShare)return;
+    const f=new File([bl],'ata-tegim.jpg',{type:bl.type||'image/jpeg'});if(!navigator.canShare({files:[f]}))return;
+    e.preventDefault();navigator.share({files:[f],text:a._t}).catch(er=>{if(!er||er.name!=='AbortError')window.open(a.href,'_blank','noopener')})});
+  document.addEventListener('click',e=>{const b=e.target.closest('.cp');if(!b)return;const n='+'+phone;
+    const done=ok=>{b.textContent=ok?'✓ Көшірілді':n;setTimeout(()=>b.textContent='Нөмірді көшіру',2500)};
+    try{navigator.clipboard.writeText(n).then(()=>done(true),()=>done(false))}catch(_){done(false)}});
+  $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)$('s-'+b.dataset.to).scrollIntoView({behavior:'smooth'})});
+  const chipsEl=[...document.querySelectorAll('.chip')];
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){chipsEl.forEach(c=>c.classList.toggle('on','s-'+c.dataset.to===en.target.id));
+    const on=chipsEl.find(c=>c.classList.contains('on'));on&&on.scrollIntoView({block:'nearest',inline:'center'})}}),{rootMargin:'-35% 0px -60% 0px'});
+  document.querySelectorAll('section[data-i]').forEach(s=>io.observe(s));
+  readHash();
+}).catch(()=>{$('list').innerHTML='<p class="load">Каталог жүктелмеді. Бетті қайта ашып көріңіз.</p>'});
+window.addEventListener('hashchange',readHash);
+readHash();
+}
+</script>
+</body>
+</html>
+
+</body></html>
